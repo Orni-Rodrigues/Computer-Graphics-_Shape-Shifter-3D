@@ -13,3 +13,9 @@ A computer graphics project developed using Python.
 
 ## Author
 Orni Rodrigues
+
+## Screenshot
+
+## Screenshot
+
+![Project Screenshot](Screenshot.png)
